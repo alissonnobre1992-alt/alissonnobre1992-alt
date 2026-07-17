@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá! Eu sou o Alisson 👋
 
-<!--
-**alissonnobre1992-alt/alissonnobre1992-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seja bem-vindo ao meu GitHub!
 
-Here are some ideas to get you started:
+Sou estudante de Engenharia de Software e utilizo este espaço para registrar minha evolução como desenvolvedor. Aqui você vai encontrar projetos pessoais, exercícios, desafios, trabalhos da faculdade e tudo o que estou aprendendo ao longo da minha jornada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou estudando Python e JavaScript, sempre buscando colocar em prática cada novo conceito por meio de projetos reais. Acredito que aprender construindo é uma das melhores formas de evoluir.
+
+Este perfil é, acima de tudo, um registro da minha caminhada. Conforme vou adquirindo experiência, novos projetos e tecnologias serão adicionados por aqui.
+
+Sinta-se à vontade para explorar os repositórios. 🚀
+
+## Espero que, daqui a alguns anos, este perfil conte toda essa história.
