@@ -1,20 +1,18 @@
-# Olá! Eu sou o Alisson 👋
+# Olá, eu sou o Alisson 👋
 
-Seja bem-vindo ao meu GitHub!
+Estudante de Engenharia de Software em Ribeirão Preto, em busca da primeira oportunidade em tecnologia (estágio ou vaga júnior).
 
-Sou estudante de Engenharia de Software e utilizo este espaço para registrar minha evolução como desenvolvedor. Aqui você vai encontrar projetos pessoais, exercícios, desafios, trabalhos da faculdade e tudo o que estou aprendendo ao longo da minha jornada.
+Venho da área de logística, e meus projetos partem de problemas do dia a dia.
 
-Atualmente estou estudando Python e JavaScript, sempre buscando colocar em prática os conhecimentos adquiridos por meio de projetos. Acredito que aprender construindo é uma das melhores formas de evoluir.
+## Projetos
 
-Este perfil é um registro da minha caminhada como desenvolvedor. Conforme avanço nos estudos, novos projetos, tecnologias e desafios vão sendo adicionados por aqui.
+- **[Controle de candidaturas](https://github.com/alissonnobre1992-alt/controle-candidaturas)**: Python + MySQL, controla vagas e gera relatórios em SQL
+- **[Conferência de entregas](https://github.com/alissonnobre1992-alt/conferencia-entregas)**: Python + pandas, compara pedidos com entregas e gera relatório em Excel
 
-Sinta-se à vontade para explorar os repositórios. 🚀
+## Tecnologias
 
-> Espero que, daqui a alguns anos, este perfil conte toda essa história.
-## Atualmente estou estudando
+Python · SQL (MySQL) · pandas · Git e GitHub · JavaScript (básico)
 
-- 📚 Engenharia de Software
-- 💛 JavaScript (Alura)
-- 🐍 Python
-- 🌐 HTML e CSS
-- 🌱 Git e GitHub
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/alisson-nobre-9ba149114)
