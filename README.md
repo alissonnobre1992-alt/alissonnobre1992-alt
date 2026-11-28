@@ -8,6 +8,7 @@ Venho da área de logística, e meus projetos partem de problemas do dia a dia.
 
 - **[Controle de candidaturas](https://github.com/alissonnobre1992-alt/controle-candidaturas)**: Python + MySQL. Cadastra vagas, acompanha o status de cada uma e gera relatórios em SQL, como as que estão sem resposta há mais de 7 dias.
 - **[Conferência de entregas](https://github.com/alissonnobre1992-alt/conferencia-entregas)**: Python + pandas. Compara pedidos com entregas e gera um relatório em Excel com as divergências.
+- **[Consulta de CEP](https://github.com/alissonnobre1992-alt/consulta-cep)**: JavaScript. Digita o CEP e mostra o endereço, buscando os dados na API pública ViaCEP.
 
 ## Tecnologias
 
