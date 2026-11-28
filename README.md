@@ -1,17 +1,17 @@
 # Olá, eu sou o Alisson 👋
 
-Estudante de Engenharia de Software em Ribeirão Preto, em busca da primeira oportunidade em tecnologia (estágio ou vaga júnior).
+Estudante de Engenharia de Software (2º semestre concluído) em Ribeirão Preto, em busca da primeira oportunidade em tecnologia (estágio ou vaga júnior).
 
 Venho da área de logística, e meus projetos partem de problemas do dia a dia.
 
 ## Projetos
 
-- **[Controle de candidaturas](https://github.com/alissonnobre1992-alt/controle-candidaturas)**: Python + MySQL, controla vagas e gera relatórios em SQL
-- **[Conferência de entregas](https://github.com/alissonnobre1992-alt/conferencia-entregas)**: Python + pandas, compara pedidos com entregas e gera relatório em Excel
+- **[Controle de candidaturas](https://github.com/alissonnobre1992-alt/controle-candidaturas)**: Python + MySQL. Cadastra vagas, acompanha o status de cada uma e gera relatórios em SQL, como as que estão sem resposta há mais de 7 dias.
+- **[Conferência de entregas](https://github.com/alissonnobre1992-alt/conferencia-entregas)**: Python + pandas. Compara pedidos com entregas e gera um relatório em Excel com as divergências.
 
 ## Tecnologias
 
-Python · SQL (MySQL) · pandas · Git e GitHub · JavaScript (básico)
+Python · SQL (MySQL) · pandas · openpyxl · Git e GitHub · JavaScript (básico)
 
 ## Contato
 
